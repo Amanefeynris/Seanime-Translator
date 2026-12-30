@@ -17,7 +17,7 @@ jobs:
         run: |
           set -euo pipefail
           zip=SeanimeTranslator-1.6-Portable.zip
-          gh api "repos/$GITHUB_REPOSITORY/contents/downloads/$zip?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$zip"
+          curl --fail --silent --show-error --retry 3 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/downloads/$zip" -o "$zip"
           echo "aba82e0423b66c200ca0109b7a5e822986923960aa24835f97a0aefd98adbdbf  $zip" | sha256sum -c -
           unzip "$zip" SeanimeTranslator.exe LICENSE Licencias.txt
           echo "9b0583f0b0bb985ee694ae46f3cc8e58c479f00306705b7fb6dcfd3dfdac1aa6  SeanimeTranslator.exe" | sha256sum -c -
