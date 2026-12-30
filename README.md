@@ -2,7 +2,7 @@
   <img src="assets/logo.png" width="118" alt="Icono de Seanime Translator">
 </p>
 <h1 align="center">Seanime Translator</h1>
-<p align="center">Traduce los subtítulos de tus animes al español latino sin salir del reproductor de Seanime.</p>
+<p align="center">Subtítulos de anime que suenan naturales en español latino.</p>
 <p align="center">
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-7657ca"></a>
   <img alt="Versión 1.6" src="https://img.shields.io/badge/versión-1.6-8064db">
@@ -17,15 +17,13 @@
   <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
 </p>
 
-## ¿Para qué sirve?
+## ¿Por qué Seanime Translator?
 
-Encontraste el episodio que querías ver, pero solo trae subtítulos en inglés. Selecciona esa pista en [Seanime](https://seanime.app/) y deja que Seanime Translator traduzca el texto con Gemini. El reproductor conserva los tiempos de la pista original.
-
-El traductor funciona en segundo plano y guarda las traducciones en tu PC para reutilizarlas al repetir un episodio. Necesitas una pista de subtítulos de texto. La aplicación no transcribe el audio ni lee subtítulos incrustados en la imagen.
+Adapta los diálogos al español latino con Gemini para conservar el tono de cada personaje y evitar traducciones literales.
 
 ## Primeros pasos
 
-Necesitas Windows de 64 bits, el reproductor integrado de Seanime con la opción **OpenAI Compatible** y una clave de Gemini. Para traducir texto nuevo, necesitas conexión a internet.
+Necesitas Windows de 64 bits, el reproductor integrado de [Seanime](https://seanime.app/) con la opción **OpenAI Compatible**, una pista de subtítulos de texto y una clave de Gemini. Para traducir texto nuevo, necesitas conexión a internet.
 
 ### 1. Abre el traductor
 
